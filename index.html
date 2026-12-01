@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f6">
+<title>For Cham Cham ♡</title>
+<style>
+:root{--pink:#f6a9c4;--deep:#c95f8c;--ink:#674958;--cream:#fffaf7;--lav:#eee8ff;--mint:#e6f5ed}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 15% 10%,#ffe2ed 0,transparent 30%),radial-gradient(circle at 90% 25%,#eee6ff 0,transparent 28%),#fff9f7;color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(900px,92%);margin:auto;padding:24px 0 70px}
+.topline{text-align:center;font:12px/1.5 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b77b94}
+.hero{min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:40px 18px}
+.tape{background:#fff1a8;padding:8px 20px;transform:rotate(-3deg);box-shadow:0 3px 8px #9d718022;font:12px Arial,sans-serif;letter-spacing:2px}
+h1{font-size:clamp(48px,10vw,90px);line-height:.98;margin:28px 0 14px;color:#c65f8b;font-weight:normal}
+.subtitle{font-size:clamp(17px,3vw,22px);max-width:540px;line-height:1.6}
+.scribble{font-size:32px;margin:12px}
+.primary,.soft{border:0;border-radius:999px;padding:14px 24px;background:#d86f9c;color:white;box-shadow:0 7px 18px #c95f8c33;transition:.2s}
+.primary:hover,.soft:hover{transform:translateY(-2px)}
+.soft{background:#fff;color:#bd648c;border:1px solid #f3c5d7;box-shadow:none}
+.section{margin:30px 0;padding:clamp(22px,5vw,42px);border:1px solid #f4dce5;border-radius:22px;background:#ffffffc9;box-shadow:0 12px 35px #a66d8310;position:relative}
+.section:before{content:"";position:absolute;inset:8px;border:1px dashed #f1c9d9;border-radius:16px;pointer-events:none}
+.section>*{position:relative}
+.kicker{text-transform:uppercase;letter-spacing:2px;font:11px Arial,sans-serif;color:#c17b99}
+h2{font-size:clamp(28px,5vw,42px);font-weight:normal;color:#bd628b;margin:10px 0 18px}
+p{line-height:1.75}
+.note{max-width:650px;margin:auto;background:#fff8df;padding:25px 26px;transform:rotate(-.5deg);box-shadow:0 6px 18px #8b6b4518;border-radius:4px}
+.note p{font-size:18px}
+.note .sign{font-style:italic;text-align:right;color:#bd628b}
+.letter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.letter{border:1px solid #f2d6e1;background:#fff7fb;border-radius:16px;padding:18px;text-align:left;color:var(--ink);min-height:120px}
+.letter strong{display:block;color:#c76591;font-size:18px;margin-bottom:8px}
+.letter small{font:12px Arial,sans-serif;color:#a77b8e}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.photo{aspect-ratio:1/1;border:2px dashed #e9b7cb;border-radius:16px;background:linear-gradient(135deg,#fff0f6,#f1edff);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;color:#b77795;padding:10px;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{font:13px Arial,sans-serif}
+input[type=file]{display:none}
+.proposal{text-align:center;background:linear-gradient(145deg,#fff0f6,#f5efff)}
+.question{font-size:clamp(32px,7vw,58px);line-height:1.15;color:#c65f8b;margin:18px 0}
+.answers{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:25px 0 10px;min-height:56px}
+#noBtn{position:relative}
+#yesBtn{font-size:19px;padding:16px 32px}
+#answer{min-height:35px;color:#bd628b;font-size:20px}
+.footer{text-align:center;color:#b58b9d;font:12px Arial,sans-serif;padding:30px}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:float 7s linear forwards;z-index:5}
+@keyframes float{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+.modal{position:fixed;inset:0;background:#5b354b99;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+.modal.show{display:flex}
+.modalcard{background:#fff8fb;border-radius:24px;padding:32px;max-width:500px;text-align:center;box-shadow:0 20px 60px #38203355}
+.modalcard h2{font-size:42px}
+@media(max-width:520px){.hero{min-height:75vh}.section{margin:18px 0}.note{padding:18px}.note p{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="topline">a tiny scrapbook made with a very big feeling</div>
+    <div class="scribble">♡ ✿ ♡</div>
+    <div class="tape">A LITTLE SOMETHING FOR YOU</div>
+    <h1>Dear Cham<br>Cham ♡</h1>
+    <p class="subtitle">I collected a few thoughts, a little courage, and a whole lot of affection. This little corner of the internet is just for you.</p>
+    <button class="primary" onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+    <div class="scribble">🌷</div>
+  </div>
+
+  <section class="section" id="story">
+    <div class="kicker">page one · a little note</div>
+    <h2>Something I wanted to tell you</h2>
+    <div class="note">
+      <p>Some people make an ordinary day feel a little brighter just by being in it. You have that effect on me, Cham Cham.</p>
+      <p>I love the little things about you, the moments we share, and the way you make me smile without even trying. I don't know exactly what every tomorrow will look like, but I know I'd love to make more memories with you.</p>
+      <p class="sign">With a smile, and a slightly nervous heart ♡</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="kicker">page two · sealed with love</div>
+    <h2>Little letters for you</h2>
+    <p>Tap a little envelope to open it.</p>
+    <div class="letter-grid">
+      <button class="letter" onclick="openLetter('When you need a smile','I hope this reminds you that someone out here is cheering for you, thinking of you, and wishing you the happiest kind of day. Keep that lovely smile safe. ♡')"><strong>💌 For a smile</strong><small>Open when you need one</small></button>
+      <button class="letter" onclick="openLetter('A reminder','You do not have to be perfect, have everything figured out, or be happy every second. You are wonderful as you are, and I hope you never forget that.')"><strong>🌷 A reminder</strong><small>Open whenever you need it</small></button>
+      <button class="letter" onclick="openLetter('One little promise','I want to keep showing up, listening, laughing with you, and making space for all the small moments that become our favourite memories.')"><strong>🎀 One promise</strong><small>Open for a tiny promise</small></button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="kicker">page three · moments worth keeping</div>
+    <h2>Our little memory wall</h2>
+    <p>Add your favourite photos together. They stay in this page while it is open; choose them again if you reopen the page.</p>
+    <div class="gallery" id="gallery">
+      <label class="photo"><span>＋ Add a memory</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+      <label class="photo"><span>＋ Add a memory</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+      <label class="photo"><span>＋ Add a memory</span><input type="file" accept="image/*" onchange="addPhoto(this)"></label>
+    </div>
+  </section>
+
+  <section class="section proposal">
+    <div class="kicker">the last page · the important question</div>
+    <div class="scribble">💗 🌸 💗</div>
+    <h2>Cham Cham...</h2>
+    <p class="subtitle" style="margin:auto">I've been wanting to ask you something. So, here goes...</p>
+    <div class="question">Will you be my girlfriend? 🥹</div>
+    <div class="answers">
+      <button class="primary" id="yesBtn" onclick="sayYes()">YES! 💗</button>
+      <button class="soft" id="noBtn" onmouseenter="dodge()" onclick="dodge()">Not yet 🙈</button>
+    </div>
+    <div id="answer"></div>
+    <p style="font-size:13px;color:#b58b9d">No pressure, just a question from my heart. ♡</p>
+  </section>
+  <div class="footer">made with love, just for Cham Cham · ♡</div>
+</div>
+
+<div class="modal" id="letterModal" onclick="if(event.target===this)closeModal()">
+  <div class="modalcard"><div style="font-size:35px">💌</div><h2 id="modalTitle"></h2><p id="modalText"></p><button class="primary" onclick="closeModal()">Keep this close ♡</button></div>
+</div>
+<div class="modal" id="yesModal">
+  <div class="modalcard"><div style="font-size:48px">💗🌷💗</div><h2>You've made me so happy!</h2><p>Here's to new memories, silly laughs, little adventures, and something beautiful together. ♡</p><button class="primary" onclick="closeYes()">A big hug! 🥹</button></div>
+</div>
+<script>
+function openLetter(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=body;document.getElementById('letterModal').classList.add('show')}
+function closeModal(){document.getElementById('letterModal').classList.remove('show')}
+function addPhoto(input){if(!input.files||!input.files[0])return;const url=URL.createObjectURL(input.files[0]);const label=input.parentElement;const img=document.createElement('img');img.src=url;img.alt='A favourite memory';label.insertBefore(img,label.firstChild);label.querySelector('span').textContent='♡';}
+function dodge(){const b=document.getElementById('noBtn');const dx=(Math.random()-.5)*150,dy=(Math.random()-.5)*70;b.style.transform=`translate(${dx}px,${dy}px)`;document.getElementById('answer').textContent='Hehe, that button is a little shy 🙈'}
+function sayYes(){document.getElementById('answer').textContent='You just made this the happiest little webpage. 💗';document.getElementById('yesModal').classList.add('show');for(let i=0;i<28;i++)setTimeout(makeHeart,i*90)}
+function closeYes(){document.getElementById('yesModal').classList.remove('show')}
+function makeHeart(){const h=document.createElement('div');h.className='heart';h.textContent=['♡','💗','🌸','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(18+Math.random()*22)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),7200)}
+</script>
+</body>
+</html>
